@@ -13,5 +13,5 @@ Un sistema completo de atención y gestión administrativa para una escuela espe
 
 **🛠️ Stack:** n8n · OpenRouter · Google Gemini · Google Sheets · Google Apps Script · GitHub Pages · HTML
 
-**📫 Contacto:** gonzacordobani1889@gmail.com_ ✨ 
+**📫 Contacto:** gonzacordobani1889@gmail.com ✨ 
 
